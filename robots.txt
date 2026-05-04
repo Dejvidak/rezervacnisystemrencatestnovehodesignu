@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin.php
+Disallow: /config.php
+Disallow: /db.php
+Disallow: /integrations.php
+Disallow: /load_times.php
+Disallow: /local_config.php
+Disallow: /local_config.example.php
+Disallow: /reservations/
+Disallow: /save_reservation.php
+Disallow: /storage/
+Disallow: /rezervacnisystemrenca-*.json
+
+Sitemap: /sitemap.xml
